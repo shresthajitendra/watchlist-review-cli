@@ -31,5 +31,6 @@ A modular command-line personal watchlist manager written in Python 3. It lets y
 ```text
 .
 ├── main.py           # Entry point and modular watchlist CLI functions
-├── watchlist.json    # JSON persistence file (created automatically when saving)
-└── README.md         # Documentation for the project
+├── .gitignore        # Ignores generated data and Python cache files
+├── watchlist.json    # Auto-generated JSON storage file (ignored by Git)
+└── README.md         # Project documentation
