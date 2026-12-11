@@ -14,5 +14,8 @@ A command-line interface (CLI) application built in Python to manage movies and 
 
 ## Running the Project
 1. Clone the repository:
-   ```bash
-   git clone [https://github.com/shresthajitendra/watchlist-review-cli.git](https://github.com/shresthajitendra/watchlist-review-cli.git)
+   git clone https://github.com/shresthajitendra/watchlist-review-cli.git
+2. Navigate into the project folder:
+   cd watchlist-review-cli
+3. Run the application:
+   python main.py
