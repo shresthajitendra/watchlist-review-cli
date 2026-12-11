@@ -70,3 +70,30 @@ def add_item(data):
     }
     save_data(data)
     print(f"{title} has been added to your watchlist.")
+
+def search_item(data):
+    if not data:
+        print("Your Watchlist is empty!")
+        return
+    query = input("Enter the title to search :").strip().lower()
+    if not query:
+        print("Search query cannot be empty.")
+        return
+    found = False
+    for title, details in data.items():
+        if query in title.lower():
+            found = True
+            category = details.get("category", "N/A")
+            rating = details.get("rating", "N/A")
+            genre = details.get("genre", "N/A")
+            review = details.get("review", "N/A")
+            release_year = details.get("release_year", "N/A")
+            print(f"Title: {title}")
+            print(f"Category: {category}")  
+            print(f"Rating: {rating}")
+            print(f"Genre: {genre}")
+            print(f"Review: {review}")
+            print(f"Release Year: {release_year}")
+            print("-" * 30)
+    if not found:
+        print("No items found matching your search query.")
