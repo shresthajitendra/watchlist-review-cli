@@ -97,3 +97,28 @@ def search_item(data):
             print("-" * 30)
     if not found:
         print("No items found matching your search query.")
+
+def main():
+    data = load_data()
+    print("Welcome to your Watchlist Manager!")
+    while True:
+        print("\n---Personal Watchlist---")
+        print("1. View Watchlist")
+        print("2. Add Item")
+        print("3. Search Item")
+        print("4. Exit")
+
+        choice = input("Enter your choice (1-4): ").strip()
+        if choice == "1":
+            view_watchlist(data)
+        elif choice == "2":
+            add_item(data)
+        elif choice == "3":
+            search_item(data)
+        elif choice == "4":
+            print("Exiting...")
+            break
+        else:
+            print("Invalid choice. Please enter a number between 1 and 4.")
+if __name__ == "__main__":
+    main()
